@@ -48,3 +48,20 @@ GOOD QUESTION TO STUDY
 
 good real worls problem optimization problem go through the problem once problem no if 
 leet code : 3946
+
+
+(01-12-26)
+A problem of Binary search + lcm + gcd and Inclusion and exclusion principle 
+inclusion and exclusion principle is like we want to find the nth ugly number that number 
+is atleast it should be divisible with the one of the given a,b,c and so instead of checking 
+every possibility we can do one thing find the number that has the count greater then equal 
+to n 
+
+that count is found using the inclusion exclusion principle that is till x how many numbers 
+will be there that is x/a +x/b + x/c and some repetions will be there right those repetions
+we should remove this is picture where exclusion comes and in the three digit we will remove 
+the lcm(a.b.c) thrice but actually we need to remove it once so that we will add 
+
+and finally the low will be the ugly number.
+in binary search formation of High is n*min(a,b,c).
+in this problem we can learn the integer overflow.
